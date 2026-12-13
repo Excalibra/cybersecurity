@@ -51,6 +51,7 @@
   `nslookup`, set `q=mx`, enter domain  
   [Namecheckr](https://www.namecheckr.com), [Knowem](https://www.knowem.com)
 - **Email/Username Assumptions?**
+- **UserSearch**: [Username, email and phone research](https://usersearch.com/) with public and premium data sources integrated in one platform. Some username searches need no account; full access requires an account and premium data is paid.
 
 ### Leaks and Data Breaches
 
